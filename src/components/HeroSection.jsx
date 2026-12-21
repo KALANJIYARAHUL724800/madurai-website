@@ -564,16 +564,15 @@ export default function HeroSection() {
               </div>
 
               <h1 className="pc-hero__title text-gradient-gold">
-                THE DIVINE ART OF PANCHOLOHA
+                மதுரை மீனாட்சி மெட்டல் ஒர்க்ஸ்
               </h1>
 
               <p className="pc-hero__subheading">
-                Where Ancient Tradition Meets Timeless Craftsmanship
+                பாரம்பரியக் கலையும் தெய்வீகக் கைவண்ணமும் சங்கமிக்கும் இடம்
               </p>
 
               <p className="pc-hero__desc">
-                Discover the sacred beauty of Panchaloha sculptures, handcrafted with
-                devotion, precision and generations of traditional artistry.
+                பக்தியுடனும் நுணுக்கமான கைவினைத் திறனுடனும் தலைமுறை தலைமுறையாகப் பாதுகாக்கப்பட்ட பாரம்பரிய முறையில் உருவாக்கப்படும் ஐம்பொன் திருமேனிகளின் தெய்வீக அழகை அனுபவியுங்கள். ஒவ்வொரு சிலையும் நம் பண்டைய கலாச்சாரத்தின் பெருமையையும், கைவினைக் கலையின் சிறப்பையும் பறைசாற்றும் தனித்துவமான படைப்பாகும்.
               </p>
 
               <div className="pc-hero__actions">
@@ -603,11 +602,10 @@ export default function HeroSection() {
             <div className="pc-story-card mx-auto">
               <span className="pc-eyebrow mb-2">Chapter II · Sacred Devotion</span>
               <h2 className="pc-story-card__title text-gradient-gold">
-                Forged in Prayer, Honoured by Generations
+                பக்தியின் வடிவம், பாரம்பரியத்தின் பெருமை
               </h2>
               <p className="pc-story-card__text">
-                Beneath the illuminated Arunachaleswarar gopuram, thousands of raised
-                hands celebrate a living Tamil heritage older than memory.
+                தெய்வீக அழகுடன் வடிவமைக்கப்பட்ட ஐம்பொன் சிலைகள், நுணுக்கமான கைவினைத் திறனுடனும் பாரம்பரிய முறையுடனும் உருவாக்கப்படுகின்றன. விநாயகர், முருகர், அம்மன், சிவபெருமான் உள்ளிட்ட பல்வேறு தெய்வங்களின் திருவுருவங்கள் முதல் கோவில் வழிபாட்டிற்கான விக்ரகங்கள் வரை, ஒவ்வொரு படைப்பிலும் பக்தியும் கலையும் சங்கமிக்கின்றன. தலைமுறைகள் கடந்தும் போற்றப்படும் தெய்வீகப் படைப்புகள்!
               </p>
             </div>
           </div>
@@ -619,11 +617,10 @@ export default function HeroSection() {
             <div className="pc-story-card mx-auto">
               <span className="pc-eyebrow mb-2">Chapter III · The Inner Threshold</span>
               <h2 className="pc-story-card__title text-gradient-gold">
-                Five Sacred Metals. One Eternal Form.
+                ஐந்து புனித உலோகங்கள். ஓர் அழியாத தெய்வீக வடிவம்.
               </h2>
               <p className="pc-story-card__text">
-                Gold, silver, copper, brass, and lead converge inside the ancient
-                granite sanctum through the single-pour lost-wax ritual.
+                தங்கம், வெள்ளி, செம்பு, பித்தளை, ஈயம் ஆகிய ஐந்து உலோகங்களின் சங்கமத்தில், பாரம்பரிய மெழுகு அச்சு முறையில் உருவாகும் காலத்தால் அழியாத ஐம்பொன் திருமேனிகள்.
               </p>
             </div>
           </div>
@@ -639,11 +636,10 @@ export default function HeroSection() {
             <div className="pc-story-card pc-story-card--finale mx-auto">
               <span className="pc-eyebrow mb-2">Chapter IV · Ananda Tandava</span>
               <h2 className="pc-story-card__title text-gradient-gold">
-                The Cosmic Dance in Eternal Gold
+                மதுரை மீனாட்சி மெட்டல் ஒர்க்ஸ்
               </h2>
               <p className="pc-story-card__text mb-4">
-                Awakened in fire and hand-chased to heirloom brilliance—continue
-                scrolling to enter our heritage atelier and sacred collection.
+               எங்களிடம் ராசிக்கல், நவரத்தினங்கள் பதித்த ... ஐம்பொன் மற்றும் வெள்ளி மோதிரங்கள், மெட்டி, காப்பு, வளையல், சாமி டாலர்கள், கட்சி தலைவர்கள் மோதிரங்கள், சாமி சிலைகள், ருத்திராட்சம், ஸ்படிகம், துளசி மாலைகள், மற்றும் அனைத்து ஐம்பொன் மற்றும் வெள்ளி வேலைகளும் எங்களது சொந்த தயாரிப்பில் குறைந்த விலையில் செய்து தரப்படும்.
               </p>
               <div className="pc-hero__actions">
                 <button

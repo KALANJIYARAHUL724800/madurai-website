@@ -115,10 +115,14 @@ export default function ContactSection({ prefilledDeity = '' }) {
                       className="font-display text-gold-bright text-uppercase"
                       style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
                     >
-                      Foundry &amp; Gallery
+                    முகவரி:
                     </div>
                     <div className="text-cream-muted small mt-1">
-                      Swamimalai &amp; Tiruvannamalai Heritage Belt,
+                      New No. 64 / Old No. 20,<br />
+                      கூடலழகர் பெருமாள் கோவில்,<br />
+                      சொர்க்கவாசல் எதிரில்,<br />
+                      மேல வடம்போக்கி தெரு,<br />
+                      மதுரை – 625001.<br />
                       <br />
                       Tamil Nadu, India
                     </div>
@@ -134,13 +138,20 @@ export default function ContactSection({ prefilledDeity = '' }) {
                       className="font-display text-gold-bright text-uppercase"
                       style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
                     >
-                      Direct Line
+                      தொலைபேசி எண்கள்:
                     </div>
                     <a
-                      href="tel:+919840000000"
+                      href="tel:+9199422 78911"
                       className="text-cream-muted small mt-1 d-inline-block text-decoration-none"
                     >
-                      +91 98400 00000
+                      +91 99422 78911
+                    </a>
+                    <br />
+                     <a
+                      href="tel:+91-86086 10862"
+                      className="text-cream-muted small mt-1 d-inline-block text-decoration-none"
+                    >
+                      +91 - 86086 10862
                     </a>
                   </div>
                 </div>
@@ -154,13 +165,13 @@ export default function ContactSection({ prefilledDeity = '' }) {
                       className="font-display text-gold-bright text-uppercase"
                       style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
                     >
-                      Concierge Email
+                      Concierge Insta Id
                     </div>
                     <a
                       href="mailto:concierge@pancholohacraft.com"
                       className="text-cream-muted small mt-1 d-inline-block text-decoration-none"
                     >
-                      concierge@pancholohacraft.com
+                      @madurai_meenakshi_metal_works
                     </a>
                   </div>
                 </div>

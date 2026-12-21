@@ -60,13 +60,13 @@ export default function Navbar() {
               href="#home"
               className="pc-brand"
               onClick={(e) => handleLinkClick(e, 'home')}
-              aria-label="Pancholoha Craft Home"
+              aria-label="மதுரை மீனாட்சி மெட்டல் ஒர்க்ஸ் Home"
             >
               <span className="pc-brand__emblem" aria-hidden="true">
                 <Flame size={18} strokeWidth={1.6} />
               </span>
               <span className="pc-brand__text">
-                <span className="pc-brand__name">PANCHOLOHA CRAFT</span>
+                <span className="pc-brand__name">மதுரை மீனாட்சி மெட்டல் ஒர்க்ஸ்</span>
                 <span className="pc-brand__sub">Aimpon Silai · Tamil Heritage</span>
               </span>
             </a>

@@ -108,6 +108,17 @@ export default function SculpturesSection({ onInquire }) {
             individually in traditional five-metal Aimpon for temples, collectors, and private
             sanctums worldwide.
           </p>
+          <span className="pc-eyebrow">எங்கள் சிற்பப் படைப்புகள்</span>
+          <h2 className="pc-section-title">
+            <span className="text-gradient-gold">தெய்வீகத் திருமேனிகளின் தொகுப்பு</span>
+          </h2>
+          <p className="pc-section-subtitle">
+            பாரம்பரியக் கலைநயத்துடன் வடிவமைக்கப்பட்ட ஐம்பொன் திருவுருவங்கள்.
+          </p>
+          <OrnamentDivider />
+          <p className="pc-section-lead">
+            நடராஜர் முதல் விநாயகர், முருகர், அம்மன் மற்றும் பல்வேறு தெய்வத் திருமேனிகள் வரை, ஒவ்வொரு சிலையும் பாரம்பரிய ஐம்பொன் கைவினை முறையில் நுணுக்கமாக உருவாக்கப்படுகிறது. கோவில்கள், இல்லங்கள் மற்றும் ஆன்மீகப் பயன்பாட்டிற்காகத் தரமான சிலைகளை வழங்குகிறோம்.
+          </p>
         </div>
 
         {/* Category Filters */}
