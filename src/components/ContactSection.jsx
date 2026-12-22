@@ -1,94 +1,104 @@
-import { useState } from 'react'
-import { CheckCircle2, Clock, Mail, MapPin, Phone, Send } from 'lucide-react'
-import { useScrollReveal } from '../hooks/useScrollReveal'
-import OrnamentDivider from './OrnamentDivider'
+import { useState } from "react";
+import { CheckCircle2, Clock, Mail, MapPin, Phone, Send } from "lucide-react";
+import { useScrollReveal } from "../hooks/useScrollReveal";
+import OrnamentDivider from "./OrnamentDivider";
 
 const INITIAL_FORM = {
-  name: '',
-  phone: '',
-  email: '',
-  message: '',
-}
+  name: "",
+  phone: "",
+  email: "",
+  message: "",
+};
 
-export default function ContactSection({ prefilledDeity = '' }) {
+export default function ContactSection({ prefilledDeity = "" }) {
   const [form, setForm] = useState(() => ({
     ...INITIAL_FORM,
     message: prefilledDeity
       ? `Namaskaram, I would like to inquire about commissioning a handcrafted Panchaloha ${prefilledDeity} sculpture. Please share available dimensions, finishes, and timeline details.`
-      : '',
-  }))
-  const [errors, setErrors] = useState({})
-  const [submitted, setSubmitted] = useState(false)
-  const [headerRef, headerVisible] = useScrollReveal()
-  const [panelRef, panelVisible] = useScrollReveal()
+      : "",
+  }));
+  const [errors, setErrors] = useState({});
+  const [submitted, setSubmitted] = useState(false);
+  const [headerRef, headerVisible] = useScrollReveal();
+  const [panelRef, panelVisible] = useScrollReveal();
 
   const handleChange = (e) => {
-    const { name, value } = e.target
-    setForm((prev) => ({ ...prev, [name]: value }))
+    const { name, value } = e.target;
+    setForm((prev) => ({ ...prev, [name]: value }));
     if (errors[name]) {
-      setErrors((prev) => ({ ...prev, [name]: undefined }))
+      setErrors((prev) => ({ ...prev, [name]: undefined }));
     }
-  }
+  };
 
   const validate = () => {
-    const nextErrors = {}
+    const nextErrors = {};
     if (!form.name.trim() || form.name.trim().length < 2) {
-      nextErrors.name = 'Please enter your full name.'
+      nextErrors.name = "Please enter your full name.";
     }
-    if (!form.phone.trim() || !/^[+]?[\d\s()-]{7,18}$/.test(form.phone.trim())) {
-      nextErrors.phone = 'Please enter a valid phone number.'
+    if (
+      !form.phone.trim() ||
+      !/^[+]?[\d\s()-]{7,18}$/.test(form.phone.trim())
+    ) {
+      nextErrors.phone = "Please enter a valid phone number.";
     }
-    if (!form.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
-      nextErrors.email = 'Please enter a valid email address.'
+    if (
+      !form.email.trim() ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())
+    ) {
+      nextErrors.email = "Please enter a valid email address.";
     }
     if (!form.message.trim() || form.message.trim().length < 10) {
-      nextErrors.message = 'Please share a brief note about your sculpture inquiry.'
+      nextErrors.message =
+        "Please share a brief note about your sculpture inquiry.";
     }
-    return nextErrors
-  }
+    return nextErrors;
+  };
 
   const handleSubmit = (e) => {
-    e.preventDefault()
-    const validationErrors = validate()
+    e.preventDefault();
+    const validationErrors = validate();
     if (Object.keys(validationErrors).length > 0) {
-      setErrors(validationErrors)
-      return
+      setErrors(validationErrors);
+      return;
     }
-    setErrors({})
-    setSubmitted(true)
-  }
+    setErrors({});
+    setSubmitted(true);
+  };
 
   const handleReset = () => {
-    setForm(INITIAL_FORM)
-    setErrors({})
-    setSubmitted(false)
-  }
+    setForm(INITIAL_FORM);
+    setErrors({});
+    setSubmitted(false);
+  };
 
   return (
     <section id="contact" className="pc-section pc-section--alt">
       <div className="container">
         <div
           ref={headerRef}
-          className={`text-center mb-5 pc-reveal ${headerVisible ? 'is-visible' : ''}`}
+          className={`text-center mb-5 pc-reveal ${headerVisible ? "is-visible" : ""}`}
         >
           <span className="pc-eyebrow">Contact</span>
           <h2 className="pc-section-title">
-            Begin Your <span className="text-gradient-gold">Sacred Commission</span>
+            Begin Your{" "}
+            <span className="text-gradient-gold">Sacred Commission</span>
           </h2>
           <p className="pc-section-subtitle">
-            Private sanctum consultations, temple consecrations &amp; global shipping.
+            Private sanctum consultations, temple consecrations &amp; global
+            shipping.
           </p>
           <OrnamentDivider />
           <p className="pc-section-lead">
-            Reach out to our heritage foundry specialists to discuss dimensions, traditional
-            iconography, custom inscriptions, and worldwide insured crating.
+            Reach out to our heritage foundry specialists to discuss dimensions,
+            traditional iconography, custom inscriptions, and worldwide insured
+            crating.
           </p>
         </div>
 
         <div
           ref={panelRef}
           className={`row g-4 g-lg-5 align-items-stretch pc-reveal ${
-            panelVisible ? 'is-visible' : ''
+            panelVisible ? "is-visible" : ""
           }`}
         >
           {/* Studio Information Card */}
@@ -97,13 +107,16 @@ export default function ContactSection({ prefilledDeity = '' }) {
               <div>
                 <h3
                   className="font-display text-cream mb-2"
-                  style={{ fontSize: '1.35rem', letterSpacing: '0.06em' }}
+                  style={{ fontSize: "1.35rem", letterSpacing: "0.06em" }}
                 >
                   Heritage Atelier
                 </h3>
-                <p className="text-cream-muted small mb-4" style={{ lineHeight: 1.75 }}>
-                  Every inquiry is personally guided by our sculpture curators in dialogue with
-                  our master sthapatis.
+                <p
+                  className="text-cream-muted small mb-4"
+                  style={{ lineHeight: 1.75 }}
+                >
+                  Every inquiry is personally guided by our sculpture curators
+                  in dialogue with our master sthapatis.
                 </p>
 
                 <div className="pc-contact-item">
@@ -113,16 +126,21 @@ export default function ContactSection({ prefilledDeity = '' }) {
                   <div>
                     <div
                       className="font-display text-gold-bright text-uppercase"
-                      style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
+                      style={{ fontSize: "0.7rem", letterSpacing: "0.14em" }}
                     >
-                    முகவரி:
+                      முகவரி:
                     </div>
                     <div className="text-cream-muted small mt-1">
-                      New No. 64 / Old No. 20,<br />
-                      கூடலழகர் பெருமாள் கோவில்,<br />
-                      சொர்க்கவாசல் எதிரில்,<br />
-                      மேல வடம்போக்கி தெரு,<br />
-                      மதுரை – 625001.<br />
+                      New No. 64 / Old No. 20,
+                      <br />
+                      கூடலழகர் பெருமாள் கோவில்,
+                      <br />
+                      சொர்க்கவாசல் எதிரில்,
+                      <br />
+                      மேல வடம்போக்கி தெரு,
+                      <br />
+                      மதுரை – 625001.
+                      <br />
                       <br />
                       Tamil Nadu, India
                     </div>
@@ -136,19 +154,23 @@ export default function ContactSection({ prefilledDeity = '' }) {
                   <div>
                     <div
                       className="font-display text-gold-bright text-uppercase"
-                      style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
+                      style={{ fontSize: "0.7rem", letterSpacing: "0.14em" }}
                     >
                       தொலைபேசி எண்கள்:
                     </div>
                     <a
-                      href="tel:+9199422 78911"
+                      href="https://wa.me/919942278911"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-cream-muted small mt-1 d-inline-block text-decoration-none"
                     >
                       +91 99422 78911
                     </a>
                     <br />
-                     <a
-                      href="tel:+91-86086 10862"
+                    <a
+                      href="https://wa.me/918608610862"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-cream-muted small mt-1 d-inline-block text-decoration-none"
                     >
                       +91 - 86086 10862
@@ -163,7 +185,7 @@ export default function ContactSection({ prefilledDeity = '' }) {
                   <div>
                     <div
                       className="font-display text-gold-bright text-uppercase"
-                      style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
+                      style={{ fontSize: "0.7rem", letterSpacing: "0.14em" }}
                     >
                       Concierge Insta Id
                     </div>
@@ -183,7 +205,7 @@ export default function ContactSection({ prefilledDeity = '' }) {
                   <div>
                     <div
                       className="font-display text-gold-bright text-uppercase"
-                      style={{ fontSize: '0.7rem', letterSpacing: '0.14em' }}
+                      style={{ fontSize: "0.7rem", letterSpacing: "0.14em" }}
                     >
                       Consultation Hours
                     </div>
@@ -198,11 +220,14 @@ export default function ContactSection({ prefilledDeity = '' }) {
 
               <div
                 className="mt-4 pt-3 border-top"
-                style={{ borderColor: 'rgba(201,154,69,0.2)' }}
+                style={{ borderColor: "rgba(201,154,69,0.2)" }}
               >
-                <p className="font-serif fst-italic text-gold-bright mb-0" style={{ fontSize: '1.05rem' }}>
-                  “Each sculpture is cast once, consecrated in tradition, and destined to endure for
-                  centuries.”
+                <p
+                  className="font-serif fst-italic text-gold-bright mb-0"
+                  style={{ fontSize: "1.05rem" }}
+                >
+                  “Each sculpture is cast once, consecrated in tradition, and
+                  destined to endure for centuries.”
                 </p>
               </div>
             </div>
@@ -222,7 +247,7 @@ export default function ContactSection({ prefilledDeity = '' }) {
                   </span>
                   <h3
                     className="font-display text-cream mb-2"
-                    style={{ fontSize: '1.65rem', letterSpacing: '0.06em' }}
+                    style={{ fontSize: "1.65rem", letterSpacing: "0.06em" }}
                   >
                     Inquiry Received
                   </h3>
@@ -231,8 +256,10 @@ export default function ContactSection({ prefilledDeity = '' }) {
                     className="text-cream-muted mb-4"
                     style={{ maxWidth: 440, lineHeight: 1.8 }}
                   >
-                    Thank you, <strong className="text-cream">{form.name}</strong>. Your inquiry
-                    has been noted by our studio desk. A curator will connect with you shortly at{' '}
+                    Thank you,{" "}
+                    <strong className="text-cream">{form.name}</strong>. Your
+                    inquiry has been noted by our studio desk. A curator will
+                    connect with you shortly at{" "}
                     <span className="text-gold-bright">{form.email}</span>.
                   </p>
                   <button
@@ -247,17 +274,21 @@ export default function ContactSection({ prefilledDeity = '' }) {
                 <form onSubmit={handleSubmit} noValidate>
                   <h3
                     className="font-display text-cream mb-2"
-                    style={{ fontSize: '1.35rem', letterSpacing: '0.06em' }}
+                    style={{ fontSize: "1.35rem", letterSpacing: "0.06em" }}
                   >
                     Send an Inquiry
                   </h3>
                   <p className="text-cream-muted small mb-4">
-                    Share your preferred deity, approximate height, or event timeline below.
+                    Share your preferred deity, approximate height, or event
+                    timeline below.
                   </p>
 
                   <div className="row g-3">
                     <div className="col-md-6">
-                      <label htmlFor="contact-name" className="form-label pc-form-label">
+                      <label
+                        htmlFor="contact-name"
+                        className="form-label pc-form-label"
+                      >
                         Name
                       </label>
                       <input
@@ -265,17 +296,22 @@ export default function ContactSection({ prefilledDeity = '' }) {
                         name="name"
                         type="text"
                         autoComplete="name"
-                        className={`form-control pc-input ${errors.name ? 'is-invalid' : ''}`}
+                        className={`form-control pc-input ${errors.name ? "is-invalid" : ""}`}
                         placeholder="Your full name"
                         value={form.name}
                         onChange={handleChange}
                         aria-invalid={Boolean(errors.name)}
                       />
-                      {errors.name && <div className="pc-invalid-msg">{errors.name}</div>}
+                      {errors.name && (
+                        <div className="pc-invalid-msg">{errors.name}</div>
+                      )}
                     </div>
 
                     <div className="col-md-6">
-                      <label htmlFor="contact-phone" className="form-label pc-form-label">
+                      <label
+                        htmlFor="contact-phone"
+                        className="form-label pc-form-label"
+                      >
                         Phone Number
                       </label>
                       <input
@@ -283,17 +319,22 @@ export default function ContactSection({ prefilledDeity = '' }) {
                         name="phone"
                         type="tel"
                         autoComplete="tel"
-                        className={`form-control pc-input ${errors.phone ? 'is-invalid' : ''}`}
+                        className={`form-control pc-input ${errors.phone ? "is-invalid" : ""}`}
                         placeholder="+91 98XXX XXXXX"
                         value={form.phone}
                         onChange={handleChange}
                         aria-invalid={Boolean(errors.phone)}
                       />
-                      {errors.phone && <div className="pc-invalid-msg">{errors.phone}</div>}
+                      {errors.phone && (
+                        <div className="pc-invalid-msg">{errors.phone}</div>
+                      )}
                     </div>
 
                     <div className="col-12">
-                      <label htmlFor="contact-email" className="form-label pc-form-label">
+                      <label
+                        htmlFor="contact-email"
+                        className="form-label pc-form-label"
+                      >
                         Email
                       </label>
                       <input
@@ -301,34 +342,44 @@ export default function ContactSection({ prefilledDeity = '' }) {
                         name="email"
                         type="email"
                         autoComplete="email"
-                        className={`form-control pc-input ${errors.email ? 'is-invalid' : ''}`}
+                        className={`form-control pc-input ${errors.email ? "is-invalid" : ""}`}
                         placeholder="you@example.com"
                         value={form.email}
                         onChange={handleChange}
                         aria-invalid={Boolean(errors.email)}
                       />
-                      {errors.email && <div className="pc-invalid-msg">{errors.email}</div>}
+                      {errors.email && (
+                        <div className="pc-invalid-msg">{errors.email}</div>
+                      )}
                     </div>
 
                     <div className="col-12">
-                      <label htmlFor="contact-message" className="form-label pc-form-label">
+                      <label
+                        htmlFor="contact-message"
+                        className="form-label pc-form-label"
+                      >
                         Message
                       </label>
                       <textarea
                         id="contact-message"
                         name="message"
                         rows="5"
-                        className={`form-control pc-input ${errors.message ? 'is-invalid' : ''}`}
+                        className={`form-control pc-input ${errors.message ? "is-invalid" : ""}`}
                         placeholder="Tell us about the sculpture you wish to commission (deity, size, finish, temple or home sanctum)..."
                         value={form.message}
                         onChange={handleChange}
                         aria-invalid={Boolean(errors.message)}
                       />
-                      {errors.message && <div className="pc-invalid-msg">{errors.message}</div>}
+                      {errors.message && (
+                        <div className="pc-invalid-msg">{errors.message}</div>
+                      )}
                     </div>
 
                     <div className="col-12 pt-2">
-                      <button type="submit" className="pc-btn-gold w-100 w-sm-auto">
+                      <button
+                        type="submit"
+                        className="pc-btn-gold w-100 w-sm-auto"
+                      >
                         Submit Inquiry
                         <Send size={15} />
                       </button>
@@ -341,5 +392,5 @@ export default function ContactSection({ prefilledDeity = '' }) {
         </div>
       </div>
     </section>
-  )
+  );
 }
