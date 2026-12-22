@@ -189,8 +189,11 @@ export default function ContactSection({ prefilledDeity = "" }) {
                     >
                       Concierge Insta Id
                     </div>
+
                     <a
-                      href="mailto:concierge@pancholohacraft.com"
+                      href="https://www.instagram.com/madurai_meenakshi_metal_works/"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-cream-muted small mt-1 d-inline-block text-decoration-none"
                     >
                       @madurai_meenakshi_metal_works

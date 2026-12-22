@@ -1,10 +1,10 @@
-import { SACRED_METALS } from '../data/siteData'
-import { useScrollReveal } from '../hooks/useScrollReveal'
-import OrnamentDivider from './OrnamentDivider'
+import { SACRED_METALS } from "../data/siteData";
+import { useScrollReveal } from "../hooks/useScrollReveal";
+import OrnamentDivider from "./OrnamentDivider";
 
 export default function AboutSection() {
-  const [mediaRef, mediaVisible] = useScrollReveal()
-  const [copyRef, copyVisible] = useScrollReveal()
+  const [mediaRef, mediaVisible] = useScrollReveal();
+  const [copyRef, copyVisible] = useScrollReveal();
 
   return (
     <section id="about" className="pc-section pc-section--alt">
@@ -15,7 +15,7 @@ export default function AboutSection() {
             <div
               ref={mediaRef}
               className={`pc-about-visual pc-reveal pc-reveal--left ${
-                mediaVisible ? 'is-visible' : ''
+                mediaVisible ? "is-visible" : ""
               }`}
             >
               <div className="pc-heritage-badge">
@@ -53,38 +53,46 @@ export default function AboutSection() {
           <div className="col-lg-6">
             <div
               ref={copyRef}
-              className={`pc-reveal pc-reveal--right ${copyVisible ? 'is-visible' : ''}`}
-              style={{ '--reveal-delay': '120ms' }}
+              className={`pc-reveal pc-reveal--right ${copyVisible ? "is-visible" : ""}`}
+              style={{ "--reveal-delay": "120ms" }}
             >
               <span className="pc-eyebrow">About Us</span>
               <h2 className="pc-section-title">
-                Living Heritage of <span className="text-gradient-gold">Aimpon Silai</span>
+                Living Heritage of{" "}
+                <span className="text-gradient-gold">Aimpon Silai</span>
               </h2>
               <p className="pc-section-subtitle">
-                Born in the Chola temples of Tamil Nadu, consecrated for generations to come.
+                Born in the Chola temples of Tamil Nadu, consecrated for
+                generations to come.
               </p>
               <OrnamentDivider align="start" />
 
               <p className="text-cream-muted mb-3">
-                Panchaloha—known across Tamil Nadu as <em className="text-cream">Aimpon</em>—is a
-                sacred five-metal alloy revered since the golden age of Chola bronze casting.
-                Guided by the ancient scriptures of <em className="text-cream">Shilpa Shastra</em>,
-                every sculpture is shaped not as a commodity, but as a living vessel of devotion
+                Panchaloha—known across Tamil Nadu as{" "}
+                <em className="text-cream">Aimpon</em>—is a sacred five-metal
+                alloy revered since the golden age of Chola bronze casting.
+                Guided by the ancient scriptures of{" "}
+                <em className="text-cream">Shilpa Shastra</em>, every sculpture
+                is shaped not as a commodity, but as a living vessel of devotion
                 and cosmic harmony.
               </p>
               <p className="text-cream-muted mb-4">
-                Working alongside hereditary sthapatis, our atelier honours the single-pour
-                lost-wax tradition (<em className="text-cream">Madhuchista Vidhana</em>). Because
-                each earthen mould is broken open once the molten metal cools, no two sculptures
-                will ever be identical—carrying the unmistakable warmth of human prayer and
-                fire-forged permanence.
+                Working alongside hereditary sthapatis, our atelier honours the
+                single-pour lost-wax tradition (
+                <em className="text-cream">Madhuchista Vidhana</em>). Because
+                each earthen mould is broken open once the molten metal cools,
+                no two sculptures will ever be identical—carrying the
+                unmistakable warmth of human prayer and fire-forged permanence.
               </p>
               <p>
-                மதுரை மீனாட்சி மெட்டல் ஒர்க்ஸ் நிறுவனத்தில், பாரம்பரியமும் பக்தியும் இணைந்த ஐம்பொன் சிலைகள் மற்றும் வெள்ளிப் பொருட்களைத் தரமான முறையில் தயாரித்து வழங்குகிறோம்.
-
-விநாயகர், முருகர், அம்மன் உள்ளிட்ட பல்வேறு தெய்வங்களின் திருவுருவங்கள், மோதிரங்கள், காப்புகள் மற்றும் பாரம்பரிய கைவினைப் பொருட்களை நுணுக்கமான வேலைப்பாடுகளுடன் உருவாக்குகிறோம்.
-
-எங்கள் நோக்கம்: தரம், நம்பிக்கை, பாரம்பரியம் ஆகியவற்றை ஒவ்வொரு படைப்பிலும் நிலைநிறுத்துவது.
+                மதுரை மீனாட்சி மெட்டல் ஒர்க்ஸ் நிறுவனத்தில், பாரம்பரியமும்
+                பக்தியும் இணைந்த ஐம்பொன் சிலைகள் மற்றும் வெள்ளிப் பொருட்களைத்
+                தரமான முறையில் தயாரித்து வழங்குகிறோம். விநாயகர், முருகர், அம்மன்
+                உள்ளிட்ட பல்வேறு தெய்வங்களின் திருவுருவங்கள், மோதிரங்கள்,
+                காப்புகள் மற்றும் பாரம்பரிய கைவினைப் பொருட்களை நுணுக்கமான
+                வேலைப்பாடுகளுடன் உருவாக்குகிறோம். எங்கள் நோக்கம்: தரம்,
+                நம்பிக்கை, பாரம்பரியம் ஆகியவற்றை ஒவ்வொரு படைப்பிலும்
+                நிலைநிறுத்துவது.
               </p>
 
               {/* Key Heritage Stats */}
@@ -113,13 +121,17 @@ export default function AboutSection() {
               <div className="pt-2">
                 <div
                   className="font-display text-uppercase text-gold-bright mb-3"
-                  style={{ fontSize: '0.7rem', letterSpacing: '0.2em' }}
+                  style={{ fontSize: "0.7rem", letterSpacing: "0.2em" }}
                 >
                   The Five Sacred Elements of Panchaloha
                 </div>
                 <div className="pc-metals-grid">
                   {SACRED_METALS.map((metal) => (
-                    <div key={metal.name} className="pc-metal-chip" title={metal.meaning}>
+                    <div
+                      key={metal.name}
+                      className="pc-metal-chip"
+                      title={metal.meaning}
+                    >
                       <div
                         className="pc-metal-chip__swatch"
                         style={{ background: metal.gradient }}
@@ -136,5 +148,5 @@ export default function AboutSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }
