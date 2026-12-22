@@ -1528,3 +1528,42 @@ body {
   html { scroll-behavior: auto; }
   .pc-reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* MOBILE SCULPTURE MODAL FIX */
+@media (max-width: 767.98px) {
+
+  .pc-backdrop {
+    align-items: flex-start;
+    justify-content: center;
+    padding: 12px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .pc-lightbox {
+    position: relative;
+    width: 100%;
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+  }
+
+  .pc-modal-close {
+    position: sticky;
+    top: 10px;
+    float: right;
+    margin-bottom: -40px;
+    margin-right: 10px;
+    z-index: 1000;
+    background: #c99a45;
+    color: #090806;
+    border-color: #f5d58a;
+    flex-shrink: 0;
+  }
+
+  .pc-lightbox > .row {
+    clear: both;
+  }
+
+}
