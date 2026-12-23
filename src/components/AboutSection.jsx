@@ -26,7 +26,7 @@ export default function AboutSection() {
               <div className="pc-temple-frame pc-corner-frame">
                 <div className="pc-temple-frame__media">
                   <img
-                    src={`${import.meta.env.BASE_URL}frames/ezgif-frame-048.webp`}
+                    src={`${import.meta.env.BASE_URL}frames/ezgif-frame-048.jpg`}
                     alt="Luminous Panchaloha Nataraja sculpture bathed in golden temple light"
                     loading="lazy"
                     decoding="async"
@@ -38,7 +38,7 @@ export default function AboutSection() {
 
               <div className="pc-about-inset">
                 <img
-                  src="/frames/ezgif-frame-004.webp"
+                  src="/frames/ezgif-frame-004.jpg"
                   alt="Towering golden gopuram of Arunachaleswarar Temple at night"
                   loading="lazy"
                   decoding="async"

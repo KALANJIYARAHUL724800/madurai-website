@@ -54,16 +54,48 @@ export default function ContactSection({ prefilledDeity = "" }) {
     return nextErrors;
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    const validationErrors = validate();
-    if (Object.keys(validationErrors).length > 0) {
-      setErrors(validationErrors);
-      return;
-    }
-    setErrors({});
-    setSubmitted(true);
-  };
+ 
+const handleSubmit = (e) => {
+  e.preventDefault();
+
+  // Validate form
+  const validationErrors = validate();
+
+  if (Object.keys(validationErrors).length > 0) {
+    setErrors(validationErrors);
+    return;
+  }
+
+  setErrors({});
+
+  // Prepare WhatsApp enquiry message
+  const whatsappMessage = `
+New Sculpture Enquiry
+
+Name: ${form.name}
+
+Phone: ${form.phone}
+
+Email: ${form.email}
+
+Message: ${form.message}
+
+--------------------------------
+Enquiry from Pancholoha Craft Website
+  `.trim();
+
+  // WhatsApp number
+  const whatsappNumber = "918754859090";
+
+  // Encode message
+  const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+    whatsappMessage
+  )}`;
+
+  // Open WhatsApp
+  window.open(whatsappURL, "_blank", "noopener,noreferrer");
+};
+
 
   const handleReset = () => {
     setForm(INITIAL_FORM);

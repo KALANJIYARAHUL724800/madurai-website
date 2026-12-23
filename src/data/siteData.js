@@ -6,7 +6,7 @@ export const TOTAL_FRAMES = 50;
 // Full Ultra-HD 1280x720 WebP frames (quality 94, method 6) from untouched original JPGs
 export const FRAME_URLS = Array.from({ length: TOTAL_FRAMES }, (_, idx) => {
   const num = String(idx + 1).padStart(3, "0");
-  return `/frames/ezgif-frame-${num}.webp`;
+  return `/frames/ezgif-frame-${num}.jpg`;
 });
 
 // High-clarity mobile 960x540 WebP frames (quality 92, method 6) for memory-conscious devices
@@ -14,7 +14,7 @@ export const MOBILE_FRAME_URLS = Array.from(
   { length: TOTAL_FRAMES },
   (_, idx) => {
     const num = String(idx + 1).padStart(3, "0");
-    return `/frames/mobile/ezgif-frame-${num}.webp`;
+    return `/frames/mobile/ezgif-frame-${num}.jpg`;
   },
 );
 
@@ -93,7 +93,7 @@ export const SCULPTURES = [
     epithet: "Lord of the Cosmic Dance",
     category: "Shaivite Icons",
     badge: "Signature Masterpiece",
-    image: "/frames/sculptures/nataraja.webp",
+    image: "/frames/sculptures/nataraja.jpg",
     alt: "Luminous Panchaloha Nataraja sculpture dancing inside a blazing golden Thiruvachi halo",
     heightRange: '18" – 72"',
     finish: "Antique Temple Gold Patina",
@@ -437,7 +437,7 @@ export const CRAFT_STAGES = [
     step: "01",
     title: "Traditional Design",
     sanskrit: "Shilpa Shastra & Talamana",
-    image: "/frames/ezgif-frame-006.webp",
+    image: "/frames/ezgif-frame-006.jpg",
     alt: "Illuminated Arunachaleswarar Temple gopuram representing classical architectural proportion",
     description:
       "Every sculpture begins in quiet contemplation and mathematical harmony. Master sthapatis measure sacred proportions using palm-leaf ratios (talamana) drawn from centuries-old Agamic scriptures and Chola temple geometry.",
@@ -447,7 +447,7 @@ export const CRAFT_STAGES = [
     step: "02",
     title: "Wax Modelling",
     sanskrit: "Madhuchista · Sacred Beeswax",
-    image: "/frames/ezgif-frame-018.webp",
+    image: "/frames/ezgif-frame-018.jpg",
     alt: "Devotees raising hands in reverence beneath the towering golden temple facade",
     description:
       "A blend of pure forest beeswax, dammar resin, and sesame oil is warmed and sculpted entirely by hand. Every curl of hair, flame tongue of the Thiruvachi, and serene curve of expression is carved directly into this unique wax figure.",
@@ -457,7 +457,7 @@ export const CRAFT_STAGES = [
     step: "03",
     title: "Mould Preparation",
     sanskrit: "Kaveri Alluvial Clay Layers",
-    image: "/frames/ezgif-frame-033.webp",
+    image: "/frames/ezgif-frame-033.jpg",
     alt: "Ancient granite temple mandapam corridor glowing softly with golden lamps",
     description:
       "The finished wax form is tenderly coated in successive layers of fine silt clay gathered from the Kaveri river basin, bound with rice husk and cotton fibre. Each coat sun-dries slowly, preserving micro-details before the wax is gently melted away.",
@@ -467,7 +467,7 @@ export const CRAFT_STAGES = [
     step: "04",
     title: "Panchaloha Metal Casting",
     sanskrit: "Aimpon · The Five-Metal Pour",
-    image: "/frames/ezgif-frame-039.webp",
+    image: "/frames/ezgif-frame-039.jpg",
     alt: "Golden temple sanctum doors opening to reveal the radiant bronze Nataraja",
     description:
       "Gold, silver, copper, brass, and lead are ceremonially combined and liquefied in a glowing furnace. In a single unbroken pour, the molten Aimpon flows into the heated clay mould—forever uniting all five sacred elements into one enduring form.",
@@ -477,7 +477,7 @@ export const CRAFT_STAGES = [
     step: "05",
     title: "Finishing & Polishing",
     sanskrit: "Chasing, Patination & Awakening",
-    image: "/frames/ezgif-frame-048.webp",
+    image: "/frames/ezgif-frame-048.jpg",
     alt: "Finished radiant golden Nataraja sculpture surrounded by glowing oil lamps",
     description:
       "Once cooled, the clay shell is broken open forever, ensuring no two sculptures are identical. Master artisans spend weeks hand-chiselling fine jewellery, engraving sacred folds, and burnishing the bronze to a luminous antique temple gold glow.",
@@ -576,7 +576,7 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "g11",
-    frame: "/frames/ezgif-frame-045.webp",
+    frame: "/frames/ezgif-frame-045.jpg",
     title: "Ring of Eternal Flame",
     category: "Nataraja",
     caption:
@@ -584,7 +584,7 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "g12",
-    frame: "/frames/ezgif-frame-050.webp",
+    frame: "/frames/ezgif-frame-050.jpg",
     title: "Ananda Tandava Finale",
     category: "Nataraja",
     caption:
