@@ -25,3 +25,6 @@ dist-ssr
 # Large installer files
 public/mobile/*.msi
 public/mobile/*.exe
+# Installer files
+*.exe
+*.msi

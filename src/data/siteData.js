@@ -430,6 +430,475 @@ export const SCULPTURES = [
       leadTime: "3 – 7 Days",
     },
   },
+  {
+  "id": "panchaloha-karuppasamy-idol-86086",
+  "name": "Panchaloha Karuppasamy Idol with Aruval & Gada",
+  "epithet": "Divine Guardian Deity · Sacred Tamil Heritage",
+  "category": "Panchaloha Vigrahas & Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img1.jpeg",
+  "alt": "Traditional panchaloha metal idol of Lord Karuppasamy standing on a tiered pedestal, holding a raised curved sword (aruval) in his right hand and resting a mace (gada) in his left hand, adorned with royal ornaments and crown",
+  "lengthRange": "3.5\" – 5\" Height (Traditional Miniature Vigraha)",
+  "finish": "Antique Brass / Polished Panchaloha Gold-Tone Finish",
+  "description": "An intricately cast panchaloha idol of Lord Karuppasamy (the revered Tamil guardian deity), depicted in a fierce heroic posture holding a raised aruval (curved warrior sword) in his right hand and a gada (mace) by his side. Rendered with traditional ornamental attire, mustache, warrior crown, and standing firmly on a tiered square pedestal—ideal for home shrines, temple worship, protective altar placement, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Antique Gold-Tone Brass",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Guardian Deity Worship & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-madurai-veeran-idol-img2",
+  "name": "Panchaloha Madurai Veeran Idol (Karuppasamy Warrior)",
+  "epithet": "Divine Protector · Traditional Tamil Guardian Deity",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img2.jpeg",
+  "alt": "Traditional panchaloha metal idol of Lord Madurai Veeran / Karuppasamy standing on an ornamental lotus pedestal, holding an aruval (curved warrior sword) resting on his right shoulder, wearing a sacred garland, traditional dhoti, and carrying a symbolic travel bag / pouch at his waist",
+  "lengthRange": "3.5\" – 4.5\" Height (Traditional Miniature Vigraha)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "An intricately cast traditional panchaloha idol of Lord Madurai Veeran (the legendary guardian warrior deity / Karuppannasamy), captured carrying his sacred aruval (curved sword) over his right shoulder and holding a traveler's bundle / pouch at his left hip. Depicted with a heroic warrior mustache, sacred garland, protective ornaments, and standing firmly atop a carved lotus-petal base. Handcrafted according to traditional Tamil folk and temple iconography for protection, home shrines, and village deity worship.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Brass Finish",
+    "technique": "Lost-Wax Hand Casting, Traditional Chasing & Hand Polishing",
+    "wearStyle": "Home Altar, Guardian Deity Puja & Sacred Temple Heritage",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-temple-gopuram-pendant-img3",
+  "name": "Panchaloha Sacred Hill Temple Gopuram Pendant",
+  "epithet": "3D Miniature Shrine · Sacred Temple Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img3.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant framed in a square arch, depicting a conical sacred hill temple with a detailed stepped gopuram tower, miniature deity carvings at the base, and a grooved bail loop at the top",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast 3D panchaloha pendant modeled as a sacred hilltop shrine inside a minimalist rectangular frame. The conical dome features intricate micro-relief carvings of a towering stepped gopuram flanked by miniature shrine arches and deity figures at the base, finished with a ribbed top bail—crafted for devotional chain wear, temple visits, and heirloom gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-shivalingam-nandi-set-img4",
+  "name": "Panchaloha Shivalingam with Nandi Set",
+  "epithet": "Sacred Shrine Pair · Shaivite Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img4.jpeg",
+  "alt": "Traditional panchaloha metal set featuring an ornate Shivalingam on a carved lotus avudaiyar base beside a seated Nandi bull on a beaded rectangular pedestal",
+  "lengthRange": "2.5\" – 4\" Height (Set of 2: Lingam & Nandi)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A sacred panchaloha duo pairing a carved Shivalingam set into a sculpted lotus avudaiyar pedestal with a seated Nandi (sacred bull) adorned with necklaces, bells, and ornamental trappings. Cast with traditional relief motifs for daily abhishekam, home puja altars, temple sanctums, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Abhishekam Set & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-karuppasamy-idol-img5",
+  "name": "Panchaloha Karuppasamy Idol with Aruval & Gada",
+  "epithet": "Divine Guardian Deity · Sacred Tamil Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img5.jpeg",
+  "alt": "Traditional panchaloha metal idol of Lord Karuppasamy standing on a tiered square pedestal, holding a raised curved sword (aruval) in his right hand and resting a mace (gada) in his left hand, adorned with warrior ornaments and crown",
+  "lengthRange": "3.5\" – 5\" Height (Traditional Miniature Vigraha)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "An intricately cast panchaloha idol of Lord Karuppasamy (the revered Tamil guardian deity), depicted in a fierce heroic posture holding a raised aruval (curved warrior sword) in his right hand and a gada (mace) by his side. Rendered with traditional ornamental attire, mustache, warrior crown, and standing firmly on a tiered square pedestal—crafted for home shrines, temple worship, protective altar placement, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Antique Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Guardian Deity Worship & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-ayyappan-utkutikasana-idol-img6",
+  "name": "Panchaloha Lord Ayyappan Idol (Seated on Lotus Pedestal)",
+  "epithet": "Dharma Sastha · Sacred Sabarimala Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img6.jpeg",
+  "alt": "Traditional panchaloha metal idol of Lord Ayyappan seated in a meditative royal posture on a lotus-petal pedestal over a carved square base, wearing a sacred thread (poonool), crown, earrings, and holding a yogic staff/mace in his right hand",
+  "lengthRange": "3.5\" – 5\" Height (Traditional Miniature Vigraha)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast panchaloha idol of Lord Ayyappan (Dharma Sastha), seated serenely atop a double-tiered lotus pedestal over a sculpted square base. Crafted with traditional South Indian iconography featuring a conical crown, sacred thread (poonool), necklaces, circular earrings, and holding a ceremonial object in his right hand while displaying a blessing gesture with his left—ideal for home puja altars, Mandala Kalam worship, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sabarimala Devotional Worship & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-vishwaroopa-pendant-img7",
+  "name": "Panchaloha Vishwaroopa Lakshmi Narayana Pendant",
+  "epithet": "Multi-Headed Cosmic Form · Sacred Temple Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img7.jpeg",
+  "alt": "Intricate panchaloha gold-toned pendant depicting the Vishwaroopa cosmic form with tiered rows of multiple heads and radiating arms framing a seated divine couple on a lotus pedestal, topped with a ribbed bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely detailed panchaloha pendant portraying the grand Vishwaroopa form—featuring stacked tiers of multiple heads rising above a seated divine couple on a carved lotus-petal pedestal, encircled by an aura of radiating arms holding sacred attributes. Finished with a grooved top bail loop for devotional chain wear, temple visits, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-tirupati-balaji-gopuram-idol-img8",
+  "name": "Panchaloha Tirupati Balaji Temple Gopuram Idol",
+  "epithet": "Miniature Sanctum Shrine · Sacred Tirumala Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img8.jpeg",
+  "alt": "Intricately cast panchaloha miniature Dravidian temple gopuram shrine featuring Lord Venkateswara (Tirupati Balaji) standing inside a recessed central sanctum arch flanked by carved pillars, topped with a multi-tiered tower and row of kalasams on a footed rectangular base",
+  "lengthRange": "4\" – 6\" Height (Miniature Temple Shrine)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely crafted panchaloha miniature temple shrine modeled after a traditional South Indian Dravidian rajagopuram, enshrining Lord Venkateswara (Tirupati Balaji) within a detailed central arched sanctum. Flanked by sculpted pillars and crowned with ornate tiered storeys, a barrel-vaulted shikhara, and a row of miniature kalasams resting on a beaded, footed rectangular platform—ideal for home puja altars, spiritual decor, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Hand Casting, Architectural Micro-Detailing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-tirupati-balaji-gopuram-idol-img9",
+  "name": "Panchaloha Tirupati Balaji Temple Gopuram Idol",
+  "epithet": "Miniature Sanctum Shrine · Sacred Tirumala Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img9.jpeg",
+  "alt": "Intricately cast panchaloha miniature Dravidian temple gopuram shrine featuring Lord Venkateswara (Tirupati Balaji) standing inside a recessed central sanctum arch flanked by carved pillars, topped with a multi-tiered tower and row of kalasams on a footed rectangular base",
+  "lengthRange": "4\" – 6\" Height (Miniature Temple Shrine)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely crafted panchaloha miniature temple shrine modeled after a traditional South Indian Dravidian rajagopuram, enshrining Lord Venkateswara (Tirupati Balaji) within a detailed central arched sanctum. Flanked by sculpted pillars and crowned with ornate tiered storeys, a barrel-vaulted shikhara, and a row of miniature kalasams resting on a beaded, footed rectangular platform—ideal for home puja altars, spiritual decor, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Hand Casting, Architectural Micro-Detailing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-ayyappan-utkutikasana-idol-img10",
+  "name": "Panchaloha Lord Ayyappan Idol (Seated on Lotus Pedestal)",
+  "epithet": "Dharma Sastha · Sacred Sabarimala Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img10.jpeg",
+  "alt": "Traditional panchaloha metal idol of Lord Ayyappan seated in a meditative royal posture on a lotus-petal pedestal over a carved square base, wearing a sacred thread (poonool), crown, earrings, and holding a yogic staff/mace in his right hand",
+  "lengthRange": "3.5\" – 5\" Height (Traditional Miniature Vigraha)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast panchaloha idol of Lord Ayyappan (Dharma Sastha), seated serenely atop a double-tiered lotus pedestal over a sculpted square base. Crafted with traditional South Indian iconography featuring a conical crown, sacred thread (poonool), necklaces, circular earrings, and holding a ceremonial object in his right hand while displaying a blessing gesture with his left—ideal for home puja altars, Mandala Kalam worship, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sabarimala Devotional Worship & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-tirupati-balaji-gopuram-idol-img11",
+  "name": "Panchaloha Tirupati Balaji Temple Gopuram Idol",
+  "epithet": "Miniature Sanctum Shrine · Sacred Tirumala Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img11.jpeg",
+  "alt": "Intricately cast panchaloha miniature Dravidian temple gopuram shrine featuring Lord Venkateswara (Tirupati Balaji) standing inside a recessed central sanctum arch flanked by carved pillars, topped with a multi-tiered tower and row of kalasams on a footed rectangular base",
+  "lengthRange": "4\" – 6\" Height (Miniature Temple Shrine)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely crafted panchaloha miniature temple shrine modeled after a traditional South Indian Dravidian rajagopuram, enshrining Lord Venkateswara (Tirupati Balaji) within a detailed central arched sanctum. Flanked by sculpted pillars and crowned with ornate tiered storeys, a barrel-vaulted shikhara, and a row of miniature kalasams resting on a beaded, footed rectangular platform—ideal for home puja altars, spiritual decor, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Hand Casting, Architectural Micro-Detailing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-murugan-peacock-arch-pendant-img12",
+  "name": "Panchaloha Lord Murugan with Peacock Arch Pendant",
+  "epithet": "Vel & Mayil Sanctum · Sacred Tamil Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img12.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant featuring Lord Murugan holding a Vel with a peacock behind him, framed inside an ornate prabhavali arch crowned with a Yali motif on a tiered pedestal, topped with a ribbed bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "An intricately cast 3D panchaloha pendant portraying Lord Murugan holding his sacred Vel with his peacock (Mayil) displayed behind him, enshrined inside an ornate temple arch (prabhavali) topped with a traditional Yali crest. Set atop a sculpted stepped pedestal and finished with a ribbed top bail loop—crafted for devotional chain wear, temple visits, and heirloom gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-vishwaroopa-pendant-img13",
+  "name": "Panchaloha Vishwaroopa Lakshmi Narayana Pendant",
+  "epithet": "Multi-Headed Cosmic Form · Sacred Temple Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img13.jpeg",
+  "alt": "Intricate panchaloha gold-toned pendant depicting the Vishwaroopa cosmic form with tiered rows of multiple heads and radiating arms framing a seated divine couple on a lotus pedestal, topped with a ribbed bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely detailed panchaloha pendant portraying the grand Vishwaroopa form—featuring stacked tiers of multiple heads rising above a seated divine couple on a carved lotus-petal pedestal, encircled by an aura of radiating arms holding sacred attributes. Finished with a grooved top bail loop for devotional chain wear, temple visits, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-shivalingam-nandi-set-img14",
+  "name": "Panchaloha Shivalingam with Nandi Set",
+  "epithet": "Sacred Shrine Pair · Shaivite Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img14.jpeg",
+  "alt": "Traditional panchaloha metal set featuring an ornate Shivalingam on a carved lotus avudaiyar base beside a seated Nandi bull on a beaded rectangular pedestal",
+  "lengthRange": "2.5\" – 4\" Height (Set of 2: Lingam & Nandi)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A sacred panchaloha duo pairing a carved Shivalingam set into a sculpted lotus avudaiyar pedestal with a seated Nandi (sacred bull) adorned with necklaces, bells, and ornamental trappings. Cast with traditional relief motifs for daily abhishekam, home puja altars, temple sanctums, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Abhishekam Set & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-nataraja-prabhavali-pendant-img15",
+  "name": "Panchaloha Lord Nataraja Idol / Pendant",
+  "epithet": "Cosmic Dance of Shiva · Chola Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img15.jpeg",
+  "alt": "Intricately cast panchaloha gold-toned Lord Nataraja performing the cosmic dance (Ananda Tandava) within a flaming prabhavali arch ring, standing atop Apasmara on a carved lotus-petal pedestal, featuring dual top suspension loops",
+  "lengthRange": "2.5\" – 4\" Height (Pendant / Miniature Vigraha)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely crafted panchaloha depiction of Lord Nataraja performing the sacred Ananda Tandava (cosmic dance) surrounded by an ornate ring of fire (prabhavali) crowned with a traditional flame crest. Sculpted with flowing matted locks, four arms holding the damaru and sacred fire, and dancing atop Apasmara on a lotus-petal base, finished with dual top suspension rings for hanging, display, or ceremonial use.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Wall/Car Hanging & Sacred Temple Heritage",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-temple-gopuram-deity-pendant-img16",
+  "name": "Panchaloha Temple Rajagopuram Pendant",
+  "epithet": "Stepped Dravidian Tower · Sacred Temple Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img16.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant shaped like a multi-tiered Dravidian temple rajagopuram tower, featuring a detailed deity carving (Perumal / Narasimhar) framed within an ornate arched sanctum at the base, topped with a smooth curved bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast 3D panchaloha pendant modeled after a traditional South Indian multi-tiered temple rajagopuram. Crafted with intricate horizontal architectural tiers rising above a sculpted arched niche enshrining a deity relief at the base, and finished with a polished curved bail loop—ideal for devotional chain wear, temple visits, and heirloom gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Architectural Detailing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-tirupati-balaji-gopuram-idol-img17",
+  "name": "Panchaloha Tirupati Balaji Temple Gopuram Idol",
+  "epithet": "Miniature Sanctum Shrine · Sacred Tirumala Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img17.jpeg",
+  "alt": "Intricately cast panchaloha miniature Dravidian temple gopuram shrine featuring Lord Venkateswara (Tirupati Balaji) standing inside a recessed central sanctum arch flanked by carved pillars, topped with a multi-tiered tower and row of kalasams on a footed rectangular base",
+  "lengthRange": "4\" – 6\" Height (Miniature Temple Shrine)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely crafted panchaloha miniature temple shrine modeled after a traditional South Indian Dravidian rajagopuram, enshrining Lord Venkateswara (Tirupati Balaji) within a detailed central arched sanctum. Flanked by sculpted pillars and crowned with ornate tiered storeys, a barrel-vaulted shikhara, and a row of miniature kalasams resting on a beaded, footed rectangular platform—ideal for home puja altars, spiritual decor, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Hand Casting, Architectural Micro-Detailing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-vishwaroopa-pendant-img18",
+  "name": "Panchaloha Vishwaroopa Lakshmi Narayana Pendant",
+  "epithet": "Multi-Headed Cosmic Form · Sacred Temple Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img18.jpeg",
+  "alt": "Intricate panchaloha gold-toned pendant depicting the Vishwaroopa cosmic form with tiered rows of multiple heads and radiating arms framing a seated divine couple on a lotus pedestal, topped with a ribbed bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely detailed panchaloha pendant portraying the grand Vishwaroopa form—featuring stacked tiers of multiple heads rising above a seated divine couple on a carved lotus-petal pedestal, encircled by an aura of radiating arms holding sacred attributes. Finished with a grooved top bail loop for devotional chain wear, temple visits, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-ayyappan-arch-pendant-img19",
+  "name": "Panchaloha Lord Ayyappan Prabhavali Arch Pendant",
+  "epithet": "Dharma Sastha Sanctum · Sacred Sabarimala Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img19.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant featuring Lord Ayyappan seated in a meditative yogic posture inside an ornate prabhavali arch crowned with a floral Yali crest on a stepped pedestal, topped with a suspension bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast 3D panchaloha pendant portraying Lord Ayyappan (Dharma Sastha) seated in his signature yogic posture within an ornate temple arch (prabhavali) topped with a sculpted floral and Yali crest. Set over a stepped pedestal and finished with a top suspension loop—crafted for devotional chain wear, Sabarimala pilgrimage seasons, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-ayyappan-arch-pendant-img20",
+  "name": "Panchaloha Lord Ayyappan Prabhavali Arch Pendant",
+  "epithet": "Dharma Sastha Sanctum · Sacred Sabarimala Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img20.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant featuring Lord Ayyappan seated in a meditative yogic posture inside an ornate prabhavali arch crowned with a floral Yali crest on a stepped pedestal, topped with a suspension bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast 3D panchaloha pendant portraying Lord Ayyappan (Dharma Sastha) seated in his signature yogic posture within an ornate temple arch (prabhavali) topped with a sculpted floral and Yali crest. Set over a stepped pedestal and finished with a top suspension loop—crafted for devotional chain wear, Sabarimala pilgrimage seasons, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-ayyappan-arch-pendant-img22",
+  "name": "Panchaloha Lord Ayyappan Prabhavali Arch Pendant",
+  "epithet": "Dharma Sastha Sanctum · Sacred Sabarimala Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img22.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant featuring Lord Ayyappan seated in a meditative yogic posture inside an ornate prabhavali arch crowned with a floral Yali crest on a stepped pedestal, topped with a suspension bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast 3D panchaloha pendant portraying Lord Ayyappan (Dharma Sastha) seated in his signature yogic posture within an ornate temple arch (prabhavali) topped with a sculpted floral and Yali crest. Set over a stepped pedestal and finished with a top suspension loop—crafted for devotional chain wear, Sabarimala pilgrimage seasons, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-naga-deity-bust-idol-img23",
+  "name": "Panchaloha Naga Deity Bust Idol with Cobra Hood",
+  "epithet": "Sacred Serpent Canopy · South Indian Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img23.jpeg",
+  "alt": "Traditional panchaloha gold-toned deity bust idol framed by lotus petals beneath a multi-hooded cobra canopy, mounted on a footed rectangular pedestal with beaded trim",
+  "lengthRange": "3\" – 5\" Height (Tabletop Deity Bust)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast panchaloha deity bust framed within sculpted lotus petals and sheltered beneath a multi-hooded cobra canopy, resting on a footed rectangular pedestal with beaded trim. Crafted with traditional South Indian temple relief detailing for home puja altars, Naga worship, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Naga Worship & Temple Vigraha",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-ayyappan-arch-pendant-img24",
+  "name": "Panchaloha Lord Ayyappan Prabhavali Arch Pendant",
+  "epithet": "Dharma Sastha Sanctum · Sacred Sabarimala Heritage",
+  "category": "Aimpon Jewellery",
+  "badge": "Temple Heritage",
+  "image": "/images/img24.jpeg",
+  "alt": "Three-dimensional panchaloha gold-toned pendant featuring Lord Ayyappan seated in a meditative yogic posture inside an ornate prabhavali arch crowned with a floral Yali crest on a stepped pedestal, topped with a suspension bail loop",
+  "lengthRange": "1.2\" – 1.8\" Height (Statement 3D Pendant)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast 3D panchaloha pendant portraying Lord Ayyappan (Dharma Sastha) seated in his signature yogic posture within an ornate temple arch (prabhavali) topped with a sculpted floral and Yali crest. Set over a stepped pedestal and finished with a top suspension loop—crafted for devotional chain wear, Sabarimala pilgrimage seasons, and sacred gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax 3D Micro-Casting, Fine Chasing & Hand Polishing",
+    "wearStyle": "Devotional Pendant, Temple & Festival Wear",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-pazhani-dhandayuthapani-idol-img25",
+  "name": "Panchaloha Lord Murugan (Dhandayuthapani / Pazhani Andavar) Idol",
+  "epithet": "Sacred Staff & Bird Crest · Kongu Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img25.jpeg",
+  "alt": "Standing panchaloha gold-toned idol of Lord Murugan as Dhandayuthapani holding a tall staff topped with a perched bird, wearing a traditional turban crown, garlands, and pleated dhoti on a carved lotus and cross-lattice pedestal",
+  "lengthRange": "3\" – 5\" Height (Standing Puja Idol)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast panchaloha standing idol of Lord Murugan depicted in the Dhandayuthapani (Pazhani) tradition, holding a long staff crowned with a perched bird and adorned with ornate garlands, flowing shoulder drapery, and a pleated dhoti. Set on a lotus-petal and cross-lattice pedestal—ideal for home puja altars, devotional shrines, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-durga-lion-idol-img26",
+  "name": "Panchaloha Goddess Durga Seated on Lion Idol",
+  "epithet": "Shakti Sanctum · South Indian Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img26.jpeg",
+  "alt": "Multi-armed panchaloha gold-toned idol of Goddess Durga seated upon a striding lion on a beaded footed rectangular pedestal, displaying a circular halo, abhaya mudra, trishula, sword, chakra, mace, and bow",
+  "lengthRange": "4\" – 6\" Height (Tabletop Puja Idol)",
+  "finish": "Antique Gold-Tone Panchaloha Finish",
+  "description": "A finely cast panchaloha idol of Goddess Durga seated regally atop her striding lion mount, framed by a sculpted circular halo and holding sacred attributes including the trishula, sword, mace, and bow while extending blessings in abhaya mudra. Resting on a beaded, footed rectangular pedestal—ideal for home puja altars, Navaratri worship, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish",
+    "technique": "Lost-Wax Hand Casting, Detailed Chasing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+},
+{
+  "id": "panchaloha-murugan-vel-tamil-script-stand-img28",
+  "name": "Panchaloha Lord Murugan Vel with Tamil Script Stand",
+  "epithet": "Vibhuti, Ruby & Sacred Vel · Tamil Temple Heritage",
+  "category": "Aimpon / Panchaloha Idols",
+  "badge": "Temple Heritage",
+  "image": "/images/img28.jpeg",
+  "alt": "Standing panchaloha gold-toned Lord Murugan Vel spear on a lotus-petal base, featuring a leaf-shaped blade inlaid with white vibhuti stripes and a central crimson stone, with an open diamond frame displaying the Tamil letters முருகள் and a central Vel motif",
+  "lengthRange": "5\" – 8\" Height (Standing Puja Vel)",
+  "finish": "Antique Gold-Tone Panchaloha Finish with Enamel & Stone Accent",
+  "description": "A sacred panchaloha standing Vel dedicated to Lord Murugan, featuring a leaf-shaped spearhead inlaid with white vibhuti stripes and a central ruby-toned stone. Around the central shaft sits an ornate open diamond frame incorporating Tamil script lettering and a central Vel emblem, mounted on a sculpted lotus-petal base for home puja altars, Thaipusam devotion, and auspicious gifting.",
+  "specifications": {
+    "alloy": "Traditional 5-Metal Panchaloha / Gold-Tone Finish with Enamel & Stone Inlay",
+    "technique": "Lost-Wax Hand Casting, Openwork Detailing & Hand Polishing",
+    "wearStyle": "Home Puja Altar, Sanctum Decor & Heirloom Gifting",
+    "leadTime": "3 – 7 Days"
+  }
+}
+
 ];
 
 export const CRAFT_STAGES = [
