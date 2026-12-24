@@ -1837,13 +1837,13 @@ export const SCULPTURES = [
     },
   },
   {
-    id: "panchaloha-mayil-peacock-vahana-curved-plume-img73_2",
+    id: "panchaloha-mayil-peacock-vahana-curved-plume-img73",
     name: "Panchaloha Sacred Peacock (Mayil Vahana) Figurine",
     epithet:
       "Lord Murugan's Divine Mount & Sweeping Tail · Tamil Temple Heritage",
     category: "Aimpon / Panchaloha Idols",
     badge: "Temple Heritage",
-    image: "/images/img73_2.jpeg",
+    image: "/images/img73.jpeg",
     alt: "Antique gold-toned panchaloha figurine of a standing peacock facing left with a crested crown, collared neck, layered wing feathers, and a long sculpted tail curving upward at the tip to the right",
     lengthRange: '4" – 7" Length (Sanctum Figurine)',
     finish: "Antique Gold-Tone Panchaloha Finish",
