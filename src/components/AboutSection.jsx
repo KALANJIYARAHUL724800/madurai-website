@@ -36,7 +36,7 @@ export default function AboutSection() {
                 </div>
               </div>
 
-              <div className="pc-about-inset">
+              {/* <div className="pc-about-inset">
                 <img
                   src="/frames/ezgif-frame-004.jpg"
                   alt="Towering golden gopuram of Arunachaleswarar Temple at night"
@@ -45,7 +45,7 @@ export default function AboutSection() {
                   width="1280"
                   height="720"
                 />
-              </div>
+              </div> */}
             </div>
           </div>
 
